@@ -1,6 +1,8 @@
 module github.com/etherscan/etherscan-cli
 
-go 1.26.10
+go 1.25.0
+
+toolchain go1.26.10
 
 require (
 	github.com/BurntSushi/toml v1.6.0
